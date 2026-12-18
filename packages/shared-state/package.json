@@ -11,7 +11,7 @@
     "lint:errors": "eslint src --ext .ts,.tsx --quiet"
   },
   "dependencies": {
-    "zod": "^3.22.2"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@plane/eslint-config": "*",
