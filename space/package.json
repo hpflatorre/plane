@@ -25,7 +25,7 @@
     "@plane/types": "*",
     "@plane/ui": "*",
     "@plane/services": "*",
-    "axios": "^1.8.3",
+    "axios": "^1.21.0",
     "clsx": "^2.0.0",
     "date-fns": "^4.1.0",
     "dompurify": "^3.0.11",
